@@ -73,7 +73,7 @@ export function ProductDetail({
             </span>
           </nav>
           <div className="mt-6 flex min-h-5 gap-1.5">
-            {product.preorder ? <Tag>{t.tags.preorder}</Tag> : null}
+            {product.soldOut ? <Tag>{t.tags.soldOut}</Tag> : product.preorder ? <Tag>{t.tags.preorder}</Tag> : null}
             {product.tag ? <Tag>{t.tags[product.tag]}</Tag> : null}
           </div>
           <h1 lang="en" className="display mt-3 text-xl md:text-2xl">

@@ -2,7 +2,7 @@
 // Shopify checkout. The bag only holds piece + size; the matching Shopify
 // variant is looked up here by the piece's handle and the size name.
 import type { NextRequest } from "next/server";
-import { getProduct, getVariant } from "@/content/products";
+import { canBuy, getProduct, getVariant } from "@/content/products";
 import { countryOf } from "@/lib/country";
 import { storefront } from "@/lib/shopify-storefront";
 
@@ -32,7 +32,10 @@ export async function POST(request: NextRequest) {
         ? Math.min(Math.max(l.quantity as number, 1), 20)
         : 0,
     }))
-    .filter((l) => getProduct(l.handle) && l.size && l.quantity > 0)
+    .filter((l) => {
+      const p = getProduct(l.handle);
+      return p && canBuy(p) && l.size && l.quantity > 0;
+    })
     .slice(0, 30);
   if (!lines.length) return Response.json({ error: "empty" }, { status: 400 });
   const country = countryOf(request);

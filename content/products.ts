@@ -36,6 +36,7 @@ export type Product = {
   preorder?: boolean; // sold as a pre-order: "Pre-order" button and line
   collection?: CollectionKey; // the drop it belongs to
   upcoming?: boolean; // not released yet: cannot be bought, shows "Notify me"
+  soldOut?: boolean; // sold out: "Sold out" label, cannot be bought, shows "Notify me"
   // A piece without a price cannot be bought either: it shows "Coming soon".
   // where the piece is filed in the shop (one or several categories)
   types: ProductType[];
@@ -86,6 +87,7 @@ export const products: Product[] = [
     handle: "ghost-boxy-tee",
     collection: "ghost",
     preorder: true,
+    soldOut: true,
     types: ["tops"],
     gender: ["men", "women"],
     title: "Ghost Boxy Tee", // working name
@@ -139,6 +141,7 @@ export const products: Product[] = [
     handle: "ghost-longsleeve",
     collection: "ghost",
     preorder: true,
+    soldOut: true,
     types: ["tops"],
     gender: ["men", "women"],
     title: "Ghost Longsleeve", // working name
@@ -165,6 +168,7 @@ export const products: Product[] = [
     handle: "ghost-zip-jacket",
     collection: "ghost",
     preorder: true,
+    soldOut: true,
     types: ["sweats", "jackets"],
     gender: ["men", "women"],
     title: "Ghost Zip Jacket", // working name
@@ -192,6 +196,7 @@ export const products: Product[] = [
     handle: "ghost-joggers",
     collection: "ghost",
     preorder: true,
+    soldOut: true,
     types: ["bottoms"],
     gender: ["men", "women"],
     title: "Ghost Joggers", // working name
@@ -223,7 +228,7 @@ export const activeCategories = categories.filter((c) =>
 );
 
 /** Whether the piece can be put in the bag (it needs a price). */
-export const canBuy = (p: Product) => p.price !== undefined && !p.upcoming;
+export const canBuy = (p: Product) => p.price !== undefined && !p.upcoming && !p.soldOut;
 
 export function getProduct(handle: string) {
   return products.find((p) => p.handle === handle);
