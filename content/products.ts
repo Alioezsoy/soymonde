@@ -227,13 +227,24 @@ export const products: Product[] = [
     gender: ["men", "women"],
     title: "Cotton Candy Oversized Tee",
     price: 49,
-    colour: white,
-    swatch: "#f4f2ed",
+    colour: black,
+    swatch: "#111110",
     frames: [
-      { src: "/products/cotton-candy-oversized-tee-01.webp", alt: "Cotton Candy Oversized Tee, front", tone: "sand" },
-      { src: "/products/cotton-candy-oversized-tee-02.webp", alt: "Cotton Candy Oversized Tee, back with cotton candy print", tone: "sand" },
+      { src: "/products/cotton-candy-oversized-tee-black-01.webp", alt: "Cotton Candy Oversized Tee in black, front", tone: "sand" },
+      { src: "/products/cotton-candy-oversized-tee-black-02.webp", alt: "Cotton Candy Oversized Tee in black, back with cotton candy print", tone: "sand" },
     ],
-    otherColours: [colourway("cotton-candy-oversized-tee", "Cotton Candy Oversized Tee", "black")],
+    // shown first in black; white is the second colour
+    otherColours: [
+      {
+        key: "white",
+        colour: white,
+        swatch: "#f4f2ed",
+        frames: [
+          { src: "/products/cotton-candy-oversized-tee-01.webp", alt: "Cotton Candy Oversized Tee in white, front", tone: "sand" },
+          { src: "/products/cotton-candy-oversized-tee-02.webp", alt: "Cotton Candy Oversized Tee in white, back with cotton candy print", tone: "sand" },
+        ],
+      },
+    ],
     sizes: sizes(),
     details: [
       { en: "Oversized fit, dropped shoulder", de: "Oversized geschnitten, überschnittene Schulter", tr: "Oversize kesim, düşük omuz" },
@@ -248,13 +259,24 @@ export const products: Product[] = [
     gender: ["men", "women"],
     title: "Cotton Candy Longsleeve",
     price: 59,
-    colour: white,
-    swatch: "#f4f2ed",
+    colour: black,
+    swatch: "#111110",
     frames: [
-      { src: "/products/cotton-candy-longsleeve-01.webp", alt: "Cotton Candy Longsleeve, front", tone: "sand" },
-      { src: "/products/cotton-candy-longsleeve-02.webp", alt: "Cotton Candy Longsleeve, back with cotton candy print", tone: "sand" },
+      { src: "/products/cotton-candy-longsleeve-black-01.webp", alt: "Cotton Candy Longsleeve in black, front", tone: "sand" },
+      { src: "/products/cotton-candy-longsleeve-black-02.webp", alt: "Cotton Candy Longsleeve in black, back with cotton candy print", tone: "sand" },
     ],
-    otherColours: [colourway("cotton-candy-longsleeve", "Cotton Candy Longsleeve", "black")],
+    // shown first in black; white is the second colour
+    otherColours: [
+      {
+        key: "white",
+        colour: white,
+        swatch: "#f4f2ed",
+        frames: [
+          { src: "/products/cotton-candy-longsleeve-01.webp", alt: "Cotton Candy Longsleeve in white, front", tone: "sand" },
+          { src: "/products/cotton-candy-longsleeve-02.webp", alt: "Cotton Candy Longsleeve in white, back with cotton candy print", tone: "sand" },
+        ],
+      },
+    ],
     sizes: sizes(),
     details: [
       { en: "Oversized fit, dropped shoulder, long sleeves", de: "Oversized geschnitten, überschnittene Schulter, lange Ärmel", tr: "Oversize kesim, düşük omuz, uzun kol" },
