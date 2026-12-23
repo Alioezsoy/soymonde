@@ -73,13 +73,15 @@ export function ProductDetail({
             </span>
           </nav>
           <div className="mt-6 flex min-h-5 gap-1.5">
-            {product.soldOut ? <Tag>{t.tags.soldOut}</Tag> : product.preorder ? <Tag>{t.tags.preorder}</Tag> : null}
+            {product.upcoming ? <Tag>{t.tags.comingSoon}</Tag> : product.soldOut ? <Tag>{t.tags.soldOut}</Tag> : product.preorder ? <Tag>{t.tags.preorder}</Tag> : null}
             {product.tag ? <Tag>{t.tags[product.tag]}</Tag> : null}
           </div>
           <h1 lang="en" className="display mt-3 text-xl md:text-2xl">
             {product.title}
           </h1>
-          <p className="coord mt-3 text-sm"><Price handle={product.handle} chf={product.price} lang={lang} fallback={t.soon} /></p>
+          {product.upcoming && product.price === undefined ? null : (
+            <p className="coord mt-3 text-sm"><Price handle={product.handle} chf={product.price} lang={lang} fallback={t.soon} /></p>
+          )}
           {product.preorder && canBuy(product) ? (
             <p lang="en" className="mt-4 font-light text-stone-deep">
               {t.preorderLine}

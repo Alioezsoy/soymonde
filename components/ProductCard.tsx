@@ -43,12 +43,14 @@ export function ProductCard({
 
       <div className="flex flex-1 flex-col px-3 pb-4 pt-3 md:px-4 md:pb-5">
         <div className="flex min-h-5 flex-wrap gap-1.5">
-          {product.soldOut ? <Tag>{t.tags.soldOut}</Tag> : product.preorder ? <Tag>{t.tags.preorder}</Tag> : null}
+          {product.upcoming ? <Tag>{t.tags.comingSoon}</Tag> : product.soldOut ? <Tag>{t.tags.soldOut}</Tag> : product.preorder ? <Tag>{t.tags.preorder}</Tag> : null}
           {product.tag ? <Tag>{t.tags[product.tag]}</Tag> : null}
         </div>
         <p lang="en" className="label mt-2">{product.title}</p>
         <p className="coord mt-1.5 text-stone-deep">
-          <Price handle={product.handle} chf={product.price} lang={lang} fallback={t.soon} />
+          {product.upcoming && product.price === undefined ? null : (
+            <Price handle={product.handle} chf={product.price} lang={lang} fallback={t.soon} />
+          )}
         </p>
         <span className="mt-3 flex min-h-3 gap-1.5">
           {(product.upcoming ? [] : variantsOf(product)).map((v) => (

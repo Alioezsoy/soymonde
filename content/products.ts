@@ -67,6 +67,7 @@ const sizes = (notInStock: string[] = []): Size[] =>
 const white: Localized = { en: "White", de: "Weiss", tr: "Beyaz" };
 const bone: Localized = { en: "Bone", de: "Bone", tr: "BONE" };
 const black: Localized = { en: "Black", de: "Schwarz", tr: "Siyah" };
+const grey: Localized = { en: "Grey", de: "Grau", tr: "Gri" };
 
 /** A further colour of a piece, with front and back photos
     in /public/products/<handle>-<key>-01.webp and -02.webp. */
@@ -354,6 +355,48 @@ export const products: Product[] = [
       { en: "SOYMONDE wordmark on the chest", de: "SOYMONDE Schriftzug auf der Brust", tr: "Göğüste SOYMONDE yazısı" },
       { en: "Royal flush print on the back: five cards with the SOYMONDE monogram, ROYAL FLUSH, AGAINST ALL ODDS.", de: "Royal-Flush-Print auf dem Rücken: fünf Karten mit SOYMONDE-Monogramm, ROYAL FLUSH, AGAINST ALL ODDS.", tr: "Sırtta royal flush baskı: SOYMONDE monogramlı beş kart, ROYAL FLUSH, AGAINST ALL ODDS." },
       { en: "100% cotton", de: "100% Baumwolle", tr: "%100 pamuk" },
+    ],
+  },
+  {
+    handle: "wide-leg-joggers-black",
+    upcoming: true, // not here yet: "Coming soon", no price, "Notify me"
+    types: ["bottoms"],
+    gender: ["men", "women"],
+    title: "Wide Leg Joggers Black",
+    colour: black,
+    swatch: "#111110",
+    frames: [
+      { src: "/products/wide-leg-joggers-black-01.webp", alt: "Wide Leg Joggers Black, front", tone: "sand" },
+      { src: "/products/wide-leg-joggers-black-02.webp", alt: "Wide Leg Joggers Black, back", tone: "sand" },
+    ],
+    sizes: sizes(),
+    details: [
+      { en: "Wide leg, relaxed fit", de: "Weites Bein, lockerer Schnitt", tr: "Geniş paça, rahat kesim" },
+      { en: "Elastic waistband with drawstring", de: "Elastischer Bund mit Kordelzug", tr: "Bağcıklı lastikli bel" },
+      { en: "Textured fleece with raw, frayed edges along the seams and hems", de: "Strukturierter Fleece mit offenen, ausgefransten Kanten an Nähten und Saum", tr: "Dikiş ve paçalarda ham, saçaklı kenarlı dokulu polar" },
+      { en: "SOYMONDE print on the front", de: "SOYMONDE Print vorne", tr: "Önde SOYMONDE baskı" },
+      { en: "Two side pockets, two back pockets", de: "Zwei Seitentaschen, zwei Gesässtaschen", tr: "İki yan cep, iki arka cep" },
+    ],
+  },
+  {
+    handle: "wide-leg-joggers-grey",
+    upcoming: true, // not here yet: "Coming soon", no price, "Notify me"
+    types: ["bottoms"],
+    gender: ["men", "women"],
+    title: "Wide Leg Joggers Grey",
+    colour: grey,
+    swatch: "#9b9b98",
+    frames: [
+      { src: "/products/wide-leg-joggers-grey-01.webp", alt: "Wide Leg Joggers Grey, front", tone: "sand" },
+      { src: "/products/wide-leg-joggers-grey-02.webp", alt: "Wide Leg Joggers Grey, back", tone: "sand" },
+    ],
+    sizes: sizes(),
+    details: [
+      { en: "Wide leg, relaxed fit", de: "Weites Bein, lockerer Schnitt", tr: "Geniş paça, rahat kesim" },
+      { en: "Elastic waistband with drawstring", de: "Elastischer Bund mit Kordelzug", tr: "Bağcıklı lastikli bel" },
+      { en: "Textured fleece with raw, frayed edges along the seams and hems", de: "Strukturierter Fleece mit offenen, ausgefransten Kanten an Nähten und Saum", tr: "Dikiş ve paçalarda ham, saçaklı kenarlı dokulu polar" },
+      { en: "SOYMONDE print on the front", de: "SOYMONDE Print vorne", tr: "Önde SOYMONDE baskı" },
+      { en: "Two side pockets, two back pockets", de: "Zwei Seitentaschen, zwei Gesässtaschen", tr: "İki yan cep, iki arka cep" },
     ],
   },
 ];
