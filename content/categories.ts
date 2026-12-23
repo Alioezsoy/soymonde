@@ -10,7 +10,7 @@ export const genders = [
 
 export const categories = [
   { key: "basics", label: "Basics" },
-  { key: "tops", label: "T-Shirts & Tanktops" },
+  { key: "tops", label: "T-Shirts & Longsleeves" },
   { key: "bottoms", label: "Pants & Joggers" },
   { key: "sweats", label: "Hoodies, Sweaters & Zippers" },
   { key: "jackets", label: "Jackets" },
