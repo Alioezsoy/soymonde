@@ -164,6 +164,7 @@ export const products: Product[] = [
       { en: "SOYMONDE wordmark on the chest", de: "SOYMONDE Schriftzug auf der Brust", tr: "Göğüste SOYMONDE yazısı" },
       { en: "Smoke print on both sleeves", de: "Rauch-Print auf beiden Ärmeln", tr: "İki kolda duman baskı" },
       { en: "Cloth tag with monogram at the side seam", de: "Stofflabel mit Monogramm an der Seitennaht", tr: "Yan dikişte monogramlı kumaş etiket" },
+      { en: "100% cotton", de: "100% Baumwolle", tr: "%100 pamuk" },
     ],
   },
   {
@@ -286,6 +287,7 @@ export const products: Product[] = [
       { en: "High rib crew neck", de: "Hoher Rippkragen", tr: "Yüksek ribana yaka" },
       { en: "SOYMONDE and COTTON CANDY on the chest", de: "SOYMONDE und COTTON CANDY auf der Brust", tr: "Göğüste SOYMONDE ve COTTON CANDY yazısı" },
       { en: "Large cotton candy print on the back, with a SOYMONDE ribbon", de: "Grosser Cotton-Candy-Print auf dem Rücken mit SOYMONDE-Band", tr: "Sırtta SOYMONDE kurdeleli büyük pamuk şeker baskı" },
+      { en: "100% cotton", de: "100% Baumwolle", tr: "%100 pamuk" },
     ],
   },
   {
