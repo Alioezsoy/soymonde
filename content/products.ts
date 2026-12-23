@@ -321,6 +321,39 @@ export const products: Product[] = [
       { en: "100% cotton", de: "100% Baumwolle", tr: "%100 pamuk" },
     ],
   },
+  {
+    handle: "royal-flush-longsleeve",
+    types: ["tops"],
+    gender: ["men", "women"],
+    title: "Royal Flush Longsleeve",
+    price: 59,
+    colour: black,
+    swatch: "#111110",
+    // the back comes first
+    frames: [
+      { src: "/products/royal-flush-longsleeve-black-02.webp", alt: "Royal Flush Longsleeve in black, back with royal flush print", tone: "sand" },
+      { src: "/products/royal-flush-longsleeve-black-01.webp", alt: "Royal Flush Longsleeve in black, front", tone: "sand" },
+    ],
+    otherColours: [
+      {
+        key: "white",
+        colour: white,
+        swatch: "#f4f2ed",
+        frames: [
+          { src: "/products/royal-flush-longsleeve-02.webp", alt: "Royal Flush Longsleeve in white, back with royal flush print", tone: "sand" },
+          { src: "/products/royal-flush-longsleeve-01.webp", alt: "Royal Flush Longsleeve in white, front", tone: "sand" },
+        ],
+      },
+    ],
+    sizes: sizes(),
+    details: [
+      { en: "Oversized fit, dropped shoulder, long sleeves", de: "Oversized geschnitten, überschnittene Schulter, lange Ärmel", tr: "Oversize kesim, düşük omuz, uzun kol" },
+      { en: "High rib crew neck", de: "Hoher Rippkragen", tr: "Yüksek ribana yaka" },
+      { en: "SOYMONDE wordmark on the chest", de: "SOYMONDE Schriftzug auf der Brust", tr: "Göğüste SOYMONDE yazısı" },
+      { en: "Royal flush print on the back: five cards with the SOYMONDE monogram, ROYAL FLUSH, AGAINST ALL ODDS.", de: "Royal-Flush-Print auf dem Rücken: fünf Karten mit SOYMONDE-Monogramm, ROYAL FLUSH, AGAINST ALL ODDS.", tr: "Sırtta royal flush baskı: SOYMONDE monogramlı beş kart, ROYAL FLUSH, AGAINST ALL ODDS." },
+      { en: "100% cotton", de: "100% Baumwolle", tr: "%100 pamuk" },
+    ],
+  },
 ];
 
 /** Categories that hold at least one piece; empty ones are not shown. */
