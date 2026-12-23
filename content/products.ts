@@ -223,7 +223,6 @@ export const products: Product[] = [
   // ── Pieces outside the drop ─────────────────────────────────────────
   {
     handle: "cotton-candy-oversized-tee",
-    preorder: true,
     types: ["tops"],
     gender: ["men", "women"],
     title: "Cotton Candy Oversized Tee",
@@ -238,6 +237,27 @@ export const products: Product[] = [
     sizes: sizes(),
     details: [
       { en: "Oversized fit, dropped shoulder", de: "Oversized geschnitten, überschnittene Schulter", tr: "Oversize kesim, düşük omuz" },
+      { en: "High rib crew neck", de: "Hoher Rippkragen", tr: "Yüksek ribana yaka" },
+      { en: "SOYMONDE and COTTON CANDY on the chest", de: "SOYMONDE und COTTON CANDY auf der Brust", tr: "Göğüste SOYMONDE ve COTTON CANDY yazısı" },
+      { en: "Large cotton candy print on the back, with a SOYMONDE ribbon", de: "Grosser Cotton-Candy-Print auf dem Rücken mit SOYMONDE-Band", tr: "Sırtta SOYMONDE kurdeleli büyük pamuk şeker baskı" },
+    ],
+  },
+  {
+    handle: "cotton-candy-longsleeve",
+    types: ["tops"],
+    gender: ["men", "women"],
+    title: "Cotton Candy Longsleeve",
+    price: 59,
+    colour: white,
+    swatch: "#f4f2ed",
+    frames: [
+      { src: "/products/cotton-candy-longsleeve-01.webp", alt: "Cotton Candy Longsleeve, front", tone: "sand" },
+      { src: "/products/cotton-candy-longsleeve-02.webp", alt: "Cotton Candy Longsleeve, back with cotton candy print", tone: "sand" },
+    ],
+    otherColours: [colourway("cotton-candy-longsleeve", "Cotton Candy Longsleeve", "black")],
+    sizes: sizes(),
+    details: [
+      { en: "Oversized fit, dropped shoulder, long sleeves", de: "Oversized geschnitten, überschnittene Schulter, lange Ärmel", tr: "Oversize kesim, düşük omuz, uzun kol" },
       { en: "High rib crew neck", de: "Hoher Rippkragen", tr: "Yüksek ribana yaka" },
       { en: "SOYMONDE and COTTON CANDY on the chest", de: "SOYMONDE und COTTON CANDY auf der Brust", tr: "Göğüste SOYMONDE ve COTTON CANDY yazısı" },
       { en: "Large cotton candy print on the back, with a SOYMONDE ribbon", de: "Grosser Cotton-Candy-Print auf dem Rücken mit SOYMONDE-Band", tr: "Sırtta SOYMONDE kurdeleli büyük pamuk şeker baskı" },
