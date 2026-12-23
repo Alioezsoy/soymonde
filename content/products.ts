@@ -220,6 +220,29 @@ export const products: Product[] = [
       { en: "Cloth tag with monogram at the waist", de: "Stofflabel mit Monogramm am Bund", tr: "Belde monogramlı kumaş etiket" },
     ],
   },
+  // ── Pieces outside the drop ─────────────────────────────────────────
+  {
+    handle: "cotton-candy-oversized-tee",
+    preorder: true,
+    types: ["tops"],
+    gender: ["men", "women"],
+    title: "Cotton Candy Oversized Tee",
+    price: 49,
+    colour: white,
+    swatch: "#f4f2ed",
+    frames: [
+      { src: "/products/cotton-candy-oversized-tee-01.webp", alt: "Cotton Candy Oversized Tee, front", tone: "sand" },
+      { src: "/products/cotton-candy-oversized-tee-02.webp", alt: "Cotton Candy Oversized Tee, back with cotton candy print", tone: "sand" },
+    ],
+    otherColours: [colourway("cotton-candy-oversized-tee", "Cotton Candy Oversized Tee", "black")],
+    sizes: sizes(),
+    details: [
+      { en: "Oversized fit, dropped shoulder", de: "Oversized geschnitten, überschnittene Schulter", tr: "Oversize kesim, düşük omuz" },
+      { en: "High rib crew neck", de: "Hoher Rippkragen", tr: "Yüksek ribana yaka" },
+      { en: "SOYMONDE and COTTON CANDY on the chest", de: "SOYMONDE und COTTON CANDY auf der Brust", tr: "Göğüste SOYMONDE ve COTTON CANDY yazısı" },
+      { en: "Large cotton candy print on the back, with a SOYMONDE ribbon", de: "Grosser Cotton-Candy-Print auf dem Rücken mit SOYMONDE-Band", tr: "Sırtta SOYMONDE kurdeleli büyük pamuk şeker baskı" },
+    ],
+  },
 ];
 
 /** Categories that hold at least one piece; empty ones are not shown. */
