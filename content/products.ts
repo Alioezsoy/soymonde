@@ -109,6 +109,7 @@ export const products: Product[] = [
       { en: "SOYMONDE wordmark on the chest", de: "SOYMONDE Schriftzug auf der Brust", tr: "Göğüste SOYMONDE yazısı" },
       { en: "Afterimage print on the back", de: "Afterimage-Print auf dem Rücken", tr: "Sırtta Afterimage baskı" },
       { en: "Cloth tag with monogram at the side seam", de: "Stofflabel mit Monogramm an der Seitennaht", tr: "Yan dikişte monogramlı kumaş etiket" },
+      { en: "100% cotton", de: "100% Baumwolle", tr: "%100 pamuk" },
     ],
   },
   {
@@ -135,6 +136,7 @@ export const products: Product[] = [
       { en: "SOYMONDE wordmark on the chest", de: "SOYMONDE Schriftzug auf der Brust", tr: "Göğüste SOYMONDE yazısı" },
       { en: "Tonal circle on the back, built from stitched segments", de: "Ton-in-Ton Kreis auf dem Rücken aus aufgenähten Segmenten", tr: "Sırtta dikili parçalardan ton sür ton daire" },
       { en: "Cloth tag with monogram at the side seam", de: "Stofflabel mit Monogramm an der Seitennaht", tr: "Yan dikişte monogramlı kumaş etiket" },
+      { en: "100% cotton", de: "100% Baumwolle", tr: "%100 pamuk" },
     ],
   },
   {
@@ -251,6 +253,7 @@ export const products: Product[] = [
       { en: "High rib crew neck", de: "Hoher Rippkragen", tr: "Yüksek ribana yaka" },
       { en: "SOYMONDE and COTTON CANDY on the chest", de: "SOYMONDE und COTTON CANDY auf der Brust", tr: "Göğüste SOYMONDE ve COTTON CANDY yazısı" },
       { en: "Large cotton candy print on the back, with a SOYMONDE ribbon", de: "Grosser Cotton-Candy-Print auf dem Rücken mit SOYMONDE-Band", tr: "Sırtta SOYMONDE kurdeleli büyük pamuk şeker baskı" },
+      { en: "100% cotton", de: "100% Baumwolle", tr: "%100 pamuk" },
     ],
   },
   {
@@ -283,6 +286,39 @@ export const products: Product[] = [
       { en: "High rib crew neck", de: "Hoher Rippkragen", tr: "Yüksek ribana yaka" },
       { en: "SOYMONDE and COTTON CANDY on the chest", de: "SOYMONDE und COTTON CANDY auf der Brust", tr: "Göğüste SOYMONDE ve COTTON CANDY yazısı" },
       { en: "Large cotton candy print on the back, with a SOYMONDE ribbon", de: "Grosser Cotton-Candy-Print auf dem Rücken mit SOYMONDE-Band", tr: "Sırtta SOYMONDE kurdeleli büyük pamuk şeker baskı" },
+    ],
+  },
+  {
+    handle: "royal-flush-oversized-tee",
+    types: ["tops"],
+    gender: ["men", "women"],
+    title: "Royal Flush Oversized Tee",
+    price: 49,
+    colour: black,
+    swatch: "#111110",
+    // the back comes first
+    frames: [
+      { src: "/products/royal-flush-oversized-tee-black-02.webp", alt: "Royal Flush Oversized Tee in black, back with royal flush print", tone: "sand" },
+      { src: "/products/royal-flush-oversized-tee-black-01.webp", alt: "Royal Flush Oversized Tee in black, front", tone: "sand" },
+    ],
+    otherColours: [
+      {
+        key: "white",
+        colour: white,
+        swatch: "#f4f2ed",
+        frames: [
+          { src: "/products/royal-flush-oversized-tee-02.webp", alt: "Royal Flush Oversized Tee in white, back with royal flush print", tone: "sand" },
+          { src: "/products/royal-flush-oversized-tee-01.webp", alt: "Royal Flush Oversized Tee in white, front", tone: "sand" },
+        ],
+      },
+    ],
+    sizes: sizes(),
+    details: [
+      { en: "Oversized fit, dropped shoulder", de: "Oversized geschnitten, überschnittene Schulter", tr: "Oversize kesim, düşük omuz" },
+      { en: "High rib crew neck", de: "Hoher Rippkragen", tr: "Yüksek ribana yaka" },
+      { en: "SOYMONDE wordmark on the chest", de: "SOYMONDE Schriftzug auf der Brust", tr: "Göğüste SOYMONDE yazısı" },
+      { en: "Royal flush print on the back: five cards with the SOYMONDE monogram, ROYAL FLUSH, AGAINST ALL ODDS.", de: "Royal-Flush-Print auf dem Rücken: fünf Karten mit SOYMONDE-Monogramm, ROYAL FLUSH, AGAINST ALL ODDS.", tr: "Sırtta royal flush baskı: SOYMONDE monogramlı beş kart, ROYAL FLUSH, AGAINST ALL ODDS." },
+      { en: "100% cotton", de: "100% Baumwolle", tr: "%100 pamuk" },
     ],
   },
 ];
