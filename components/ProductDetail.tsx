@@ -114,13 +114,14 @@ export function ProductDetail({
             <AddToBag
               handle={product.handle}
               colour={variant.key}
+              colourName={variant.colour.en}
               sizes={product.sizes}
               buyable={canBuy(product)}
               preorder={!!product.preorder}
               t={t}
             />
-            {product.preorder && canBuy(product) ? (
-              <p className="mt-3 text-sm font-light text-stone-deep">{t.preorderShip}</p>
+            {canBuy(product) ? (
+              <p className="mt-3 text-sm font-light text-stone-deep">{product.preorder ? t.preorderShip : t.inStockShip}</p>
             ) : null}
           </div>
 

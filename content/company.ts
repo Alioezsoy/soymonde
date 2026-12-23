@@ -12,6 +12,8 @@ export const company = {
   returnDays: 14,
   // Pre-orders ship about this long after the order, once production is done.
   preorderShipping: { en: "about one month", de: "rund einen Monat", tr: "yaklaşık bir ay" },
+  // pieces in stock (not pre-order)
+  inStockShipping: { en: "within 1–2 weeks", de: "innerhalb von 1–2 Wochen", tr: "1–2 hafta içinde" },
 };
 
 export const social = [

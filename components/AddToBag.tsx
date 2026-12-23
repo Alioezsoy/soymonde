@@ -4,6 +4,7 @@ import { useState } from "react";
 import type { Dictionary } from "@/content/dictionaries";
 import type { Size } from "@/content/products";
 import { addToCart, openCart } from "@/lib/cart";
+import { useMarket } from "@/lib/market";
 import { subscribe, type SignupResult } from "@/lib/subscribe";
 
 /** Size choice and the main button on the product page.
@@ -14,7 +15,8 @@ import { subscribe, type SignupResult } from "@/lib/subscribe";
 export function AddToBag({
   handle,
   colour,
-  sizes,
+  colourName,
+  sizes: listed,
   buyable = true,
   preorder = false,
   t,
@@ -22,11 +24,18 @@ export function AddToBag({
   handle: string;
   /** key of the chosen colour */
   colour: string;
+  /** English name of the colour, as in Shopify, to read live stock */
+  colourName?: string;
   sizes: Size[];
   buyable?: boolean;
   preorder?: boolean;
   t: Dictionary["shop"];
 }) {
+  // sizes Shopify has run out of turn into "Notify me" as well
+  const gone = useMarket()?.soldOut?.[handle] ?? [];
+  const sizes = listed.map((s) =>
+    gone.includes(`${colourName ?? ""}/${s.label}`) ? { ...s, available: false } : s,
+  );
   const single = sizes.length === 1;
   const noneAvailable = !buyable || sizes.every((s) => !s.available);
   const [size, setSize] = useState<string | null>(single ? sizes[0].label : null);

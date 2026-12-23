@@ -25,6 +25,7 @@ export function getLegal(
     email: company.email || missing,
     days: company.returnDays,
     preorder: company.preorderShipping[lang],
+    instock: company.inStockShipping[lang],
   };
   const address = [`${c.name}, ${c.owner}`, c.street, c.city, c.country];
 
@@ -171,6 +172,7 @@ export function getLegal(
           body: [
             "Pieces marked “Pre-order” are produced after the order. Payment is due when you order.",
             `Pre-orders ship ${c.preorder} after the order, once production is finished. If there is a delay, we tell you by email; you can withdraw at any time before the piece ships (see below).`,
+            `All other pieces are in stock and ship ${c.instock} after the order.`,
           ],
         },
         {
@@ -219,6 +221,7 @@ export function getLegal(
           body: [
             "Pieces mit der Kennzeichnung „Pre-order“ werden nach der Bestellung produziert. Bezahlt wird bei der Bestellung.",
             `Pre-orders werden ${c.preorder} nach der Bestellung verschickt, sobald die Produktion abgeschlossen ist. Bei einer Verzögerung informieren wir dich per E-Mail; du kannst jederzeit vor dem Versand widerrufen (siehe unten).`,
+            `Alle anderen Pieces sind an Lager und werden ${c.instock} nach der Bestellung verschickt.`,
           ],
         },
         {
@@ -267,6 +270,7 @@ export function getLegal(
           body: [
             "“PRE-ORDER” işaretli parçalar sipariş sonrasında üretilir. Ödeme sipariş sırasında alınır.",
             `PRE-ORDER siparişleri, üretim tamamlandıktan sonra, siparişten ${c.preorder} sonra gönderilir. Bir gecikme olursa sana e-posta ile haber veririz; parça gönderilmeden önce istediğin zaman cayabilirsin (aşağıya bak).`,
+            `Diğer tüm parçalar stokta ve siparişten sonra ${c.instock} gönderilir.`,
           ],
         },
         {
@@ -305,6 +309,7 @@ export function getLegal(
           heading: "Shipping",
           body: [
             "We ship from Switzerland to Switzerland, the EU and Türkiye. Shipping costs are shown at checkout before you pay.",
+            `Pieces in stock ship ${c.instock} after your order.`,
             `Pre-orders ship ${c.preorder} after your order, once production is finished.`,
           ],
         },
@@ -341,6 +346,7 @@ export function getLegal(
           heading: "Versand",
           body: [
             "Wir versenden aus der Schweiz in die Schweiz, die EU und die Türkei. Die Versandkosten siehst du im Checkout, bevor du bezahlst.",
+            `Pieces an Lager werden ${c.instock} nach deiner Bestellung verschickt.`,
             `Pre-orders werden ${c.preorder} nach deiner Bestellung verschickt, sobald die Produktion abgeschlossen ist.`,
           ],
         },
@@ -377,6 +383,7 @@ export function getLegal(
           heading: "Kargo",
           body: [
             "İsviçre'den İsviçre'ye, AB'ye ve Türkiye'ye gönderim yapıyoruz. Kargo ücreti, ödeme yapmadan önce ödeme adımında gösterilir.",
+            `Stoktaki parçalar siparişinden sonra ${c.instock} gönderilir.`,
             `PRE-ORDER siparişleri, üretim tamamlandıktan sonra, siparişinden ${c.preorder} sonra gönderilir.`,
           ],
         },

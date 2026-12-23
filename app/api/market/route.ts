@@ -9,6 +9,8 @@ export type Market = {
   country: string;
   currency: string;
   prices: Record<string, number>;
+  /** per piece, the "Colour/Size" combinations that are out of stock */
+  soldOut?: Record<string, string[]>;
 };
 
 export async function GET(request: NextRequest) {
@@ -19,27 +21,39 @@ export async function GET(request: NextRequest) {
     const data = await storefront<
       { localization: { country: { isoCode: string; currency: { isoCode: string } } } } & Record<
         string,
-        { handle: string; variants: { nodes: { price: { amount: string } }[] } } | null
+        {
+          handle: string;
+          variants: { nodes: { price: { amount: string }; availableForSale: boolean; selectedOptions: { name: string; value: string }[] }[] };
+        } | null
       >
     >(
       `query ($country: CountryCode) @inContext(country: $country) {
         localization { country { isoCode currency { isoCode } } }
-        ${handles.map((h, i) => `p${i}: product(handle: ${JSON.stringify(h)}) { handle variants(first: 1) { nodes { price { amount } } } }`).join("\n")}
+        ${handles.map((h, i) => `p${i}: product(handle: ${JSON.stringify(h)}) { handle variants(first: 50) { nodes { price { amount } availableForSale selectedOptions { name value } } } }`).join("\n")}
       }`,
       { country },
     );
     const prices: Record<string, number> = {};
+    const soldOut: Record<string, string[]> = {};
     for (const [key, value] of Object.entries(data)) {
       if (key === "localization" || !value || !("handle" in value)) continue;
       const amount = value.variants.nodes[0]?.price.amount;
       if (amount) prices[value.handle] = Number(amount);
+      const gone = value.variants.nodes
+        .filter((v) => !v.availableForSale)
+        .map((v) => {
+          const o = Object.fromEntries(v.selectedOptions.map((x) => [x.name, x.value]));
+          return `${o.Colour ?? ""}/${o.Size ?? ""}`;
+        });
+      if (gone.length) soldOut[value.handle] = gone;
     }
     const market: Market = {
       country: data.localization.country.isoCode,
       currency: data.localization.country.currency.isoCode,
       prices,
+      soldOut,
     };
-    return Response.json(market, { headers: { "cache-control": "private, max-age=600" } });
+    return Response.json(market, { headers: { "cache-control": "private, max-age=60" } });
   } catch (error) {
     console.error("market failed:", error);
     // Shopify unreachable: fall back to the prices on the site, in CHF

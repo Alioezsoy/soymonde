@@ -46,9 +46,9 @@ export const faq: { q: Localized; a: Localized }[] = [
       tr: "Nereden gönderiyorsunuz ve ne kadar sürüyor?",
     },
     a: {
-      en: `We ship from Switzerland to Switzerland, the EU and Türkiye. Pre-orders ship ${company.preorderShipping.en} after your order, once production is finished. Shipping costs are shown at checkout.`,
-      de: `Wir versenden aus der Schweiz in die Schweiz, die EU und die Türkei. Pre-orders werden ${company.preorderShipping.de} nach deiner Bestellung verschickt, sobald die Produktion abgeschlossen ist. Die Versandkosten siehst du im Checkout.`,
-      tr: `İsviçre'den İsviçre'ye, AB'ye ve Türkiye'ye gönderiyoruz. PRE-ORDER siparişleri, üretim tamamlandıktan sonra, siparişinden ${company.preorderShipping.tr} sonra gönderilir. Kargo ücreti ödeme adımında gösterilir.`,
+      en: `We ship from Switzerland to Switzerland, the EU and Türkiye. Pieces in stock ship ${company.inStockShipping.en} after your order. Pre-orders ship ${company.preorderShipping.en} after your order, once production is finished. Shipping costs are shown at checkout.`,
+      de: `Wir versenden aus der Schweiz in die Schweiz, die EU und die Türkei. Pieces an Lager werden ${company.inStockShipping.de} nach deiner Bestellung verschickt. Pre-orders werden ${company.preorderShipping.de} nach deiner Bestellung verschickt, sobald die Produktion abgeschlossen ist. Die Versandkosten siehst du im Checkout.`,
+      tr: `İsviçre'den İsviçre'ye, AB'ye ve Türkiye'ye gönderiyoruz. Stoktaki parçalar siparişinden sonra ${company.inStockShipping.tr} gönderilir. PRE-ORDER siparişleri, üretim tamamlandıktan sonra, siparişinden ${company.preorderShipping.tr} sonra gönderilir. Kargo ücreti ödeme adımında gösterilir.`,
     },
   },
   {

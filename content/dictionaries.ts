@@ -55,6 +55,7 @@ const en = {
     // PLACEHOLDER — replace with your real terms.
     shippingText: "Ships from Switzerland. You can withdraw within 14 days of delivery, and before your order ships.",
     preorderShip: "Pre-order: ships about one month after your order, once production is finished.",
+    inStockShip: "In stock: ships within 1–2 weeks.",
     soon: "Coming soon",
     all: "All",
     empty: "Nothing here yet.",
@@ -167,6 +168,7 @@ const de: Dictionary = {
     shipping: "Versand & Rückgabe",
     shippingText: "Versand aus der Schweiz. Du kannst innerhalb von 14 Tagen nach Erhalt widerrufen, und auch schon vor dem Versand.",
     preorderShip: "Pre-order: Versand rund einen Monat nach deiner Bestellung, sobald die Produktion abgeschlossen ist.",
+    inStockShip: "An Lager: Versand innerhalb von 1–2 Wochen.",
     soon: "Demnächst",
     all: "Alle",
     empty: "Hier kommt bald etwas.",
@@ -279,6 +281,7 @@ const tr: Dictionary = {
     shipping: "Kargo & iade",
     shippingText: "İsviçre'den gönderilir. Teslimattan sonraki 14 gün içinde, siparişin gönderilmeden önce de cayabilirsin.",
     preorderShip: "PRE-ORDER: Üretim tamamlandıktan sonra, siparişinden yaklaşık bir ay sonra gönderilir.",
+    inStockShip: "Stokta: 1–2 hafta içinde gönderilir.",
     soon: "Yakında",
     all: "Tümü",
     empty: "Burada henüz bir şey yok.",
